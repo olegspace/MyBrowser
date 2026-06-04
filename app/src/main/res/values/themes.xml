@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.MyBrowser" parent="Theme.MaterialComponents.DayNight">
+        <item name="actionBarStyle">@style/MyActionBar</item>
+    </style>
+
+    <style name="MyActionBar" parent="Widget.AppCompat.ActionBar">
+        <item name="titleTextColor">@android:color/white</item>
+        <item name="background">?attr/colorPrimary</item>
+    </style>
+</resources>
